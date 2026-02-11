@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GreenJacket — 골퍼와 캐디를 위한 스마트 캐디피 결제 플랫폼. 원터치 결제, 실시간 정산, AI 매칭.">
+  <meta property="og:title" content="GreenJacket — 스마트 캐디피 결제">
+  <meta property="og:description" content="현금 없이, 정산 걱정 없이. 골퍼와 캐디 모두를 위한 결제 혁신.">
+  <meta property="og:type" content="website">
+  <title>GreenJacket — 스마트 캐디피 결제 플랫폼</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ========== 1. NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar__logo">GreenJacket</a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#video">소개</a></li>
+        <li><a href="#pain-points">페인포인트</a></li>
+        <li><a href="#features">기능</a></li>
+        <li><a href="#how-it-works">이용 방법</a></li>
+        <li><a href="#cta" class="navbar__cta">시작하기 →</a></li>
+      </ul>
+      <button class="navbar__toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== 2. HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <div class="hero__gradient-overlay"></div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">
+          서비스 오픈 — 지금 무료 가입
+        </div>
+        <h1 class="hero__title">
+          <span class="typing-text" id="typingText"></span><span class="cursor" id="typingCursor"></span>
+        </h1>
+        <p class="hero__subtitle">
+          현금 없이, 정산 걱정 없이.<br>
+          골퍼와 캐디 모두를 위한 스마트 결제 플랫폼.
+        </p>
+        <div class="hero__actions">
+          <a href="#cta" class="btn-primary">무료로 시작하기</a>
+          <a href="#video" class="btn-outline">서비스 살펴보기 ↓</a>
+        </div>
+      </div>
+      <div class="hero__floating">
+        <div class="float-card">
+          <div class="float-card__icon float-card__icon--green">💳</div>
+          <div class="float-card__info">
+            <h4>결제 완료</h4>
+            <p>₩80,000 · 방금 전</p>
+          </div>
+        </div>
+        <div class="float-card">
+          <div class="float-card__icon float-card__icon--purple">⭐</div>
+          <div class="float-card__info">
+            <h4>캐디 평점 4.9</h4>
+            <p>리뷰 328건</p>
+          </div>
+        </div>
+        <div class="float-card">
+          <div class="float-card__icon float-card__icon--blue">📊</div>
+          <div class="float-card__info">
+            <h4>오늘 매칭 127건</h4>
+            <p>실시간 업데이트</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. VIDEO SECTION ========== -->
+  <section class="video-section" id="video">
+    <div class="container">
+      <span class="section-label reveal">▶ INTRODUCTION</span>
+      <h2 class="section-title reveal delay-1">30초만에 이해하는 GreenJacket</h2>
+      <p class="section-subtitle reveal delay-2">캐디피 결제의 모든 불편함을 해결하는 방법, 영상으로 확인하세요.</p>
+      <div class="video-wrapper reveal delay-3">
+        <div class="video-wrapper__placeholder" id="videoPlaceholder">
+          <div class="play-btn">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+          </div>
+          <span>영상 재생하기</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. PAIN POINTS ========== -->
+  <section class="pain-points" id="pain-points">
+    <div class="container">
+      <div class="pain-points__header">
+        <span class="section-label reveal">PAIN POINTS</span>
+        <h2 class="section-title reveal delay-1">골퍼도, 캐디도 불편했습니다</h2>
+        <p class="section-subtitle reveal delay-2">캐디피를 둘러싼 양쪽의 문제를 정확히 알고 있습니다.</p>
+      </div>
+      <div class="pain-points__grid">
+        <!-- 골퍼 Pain Points -->
+        <div class="pain-column pain-column--golfer reveal-left">
+          <h3 class="pain-column__title"><span class="emoji">😤</span> 골퍼의 불편함</h3>
+          <div class="pain-card glass-card delay-1">
+            <div class="pain-card__icon">💸</div>
+            <div class="pain-card__text">
+              <h4>현금 준비 부담</h4>
+              <p>매번 ATM을 찾아 현금을 인출하는 번거로움. 잔돈 걱정까지.</p>
+            </div>
+          </div>
+          <div class="pain-card glass-card delay-2">
+            <div class="pain-card__icon">🤷</div>
+            <div class="pain-card__text">
+              <h4>적정 금액 혼란</h4>
+              <p>골프장마다 다른 캐디피 기준. 얼마가 적정한지 매번 고민.</p>
+            </div>
+          </div>
+          <div class="pain-card glass-card delay-3">
+            <div class="pain-card__icon">📱</div>
+            <div class="pain-card__text">
+              <h4>후기·평가 시스템 부재</h4>
+              <p>좋은 캐디를 다시 만나고 싶어도 피드백을 남길 곳이 없음.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 캐디 Pain Points -->
+        <div class="pain-column pain-column--caddy reveal-right">
+          <h3 class="pain-column__title"><span class="emoji">😓</span> 캐디의 불편함</h3>
+          <div class="pain-card glass-card delay-1">
+            <div class="pain-card__icon">💰</div>
+            <div class="pain-card__text">
+              <h4>정산 지연 & 누락</h4>
+              <p>현금 수령 후 정산까지 지연. 누락이 발생해도 확인할 방법이 없음.</p>
+            </div>
+          </div>
+          <div class="pain-card glass-card delay-2">
+            <div class="pain-card__icon">📋</div>
+            <div class="pain-card__text">
+              <h4>수기 기록의 번거로움</h4>
+              <p>일일이 수기로 기록하는 수입 관리. 세금 신고 시 더욱 복잡.</p>
+            </div>
+          </div>
+          <div class="pain-card glass-card delay-3">
+            <div class="pain-card__icon">🔒</div>
+            <div class="pain-card__text">
+              <h4>수입 관리 불투명</h4>
+              <p>체계적인 수입 통계와 분석 도구의 부재. 경력 관리의 어려움.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 5. FEATURES / SOLUTIONS ========== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features__header">
+        <span class="section-label reveal">SOLUTIONS</span>
+        <h2 class="section-title reveal delay-1">GreenJacket이 해결합니다</h2>
+        <p class="section-subtitle reveal delay-2">모든 불편함에 대응하는 스마트한 기능들.</p>
+      </div>
+      <div class="features__grid">
+        <div class="feature-card glass-card reveal delay-1">
+          <div class="feature-card__icon">💳</div>
+          <h3>원터치 결제</h3>
+          <p>QR · NFC · 앱 결제로 현금 없이 간편하게. 영수증도 자동 발급.</p>
+        </div>
+        <div class="feature-card glass-card reveal delay-2">
+          <div class="feature-card__icon">⚡</div>
+          <h3>실시간 정산</h3>
+          <p>라운드 종료 즉시 캐디 계좌로 자동 입금. 지연·누락 제로.</p>
+        </div>
+        <div class="feature-card glass-card reveal delay-3">
+          <div class="feature-card__icon">🤝</div>
+          <h3>스마트 매칭</h3>
+          <p>AI 기반 골퍼-캐디 최적 매칭. 선호도와 이력을 반영.</p>
+        </div>
+        <div class="feature-card glass-card reveal delay-4">
+          <div class="feature-card__icon">⭐</div>
+          <h3>투명한 리뷰</h3>
+          <p>양방향 평가 시스템으로 신뢰를 구축. 다음 라운드가 기대됩니다.</p>
+        </div>
+        <div class="feature-card glass-card reveal delay-5">
+          <div class="feature-card__icon">📊</div>
+          <h3>수입 대시보드</h3>
+          <p>캐디 전용 수입·통계 관리. 주간·월간 리포트 자동 생성.</p>
+        </div>
+        <div class="feature-card glass-card reveal delay-6">
+          <div class="feature-card__icon">🌏</div>
+          <h3>글로벌 확장</h3>
+          <p>다국어·다통화 지원. 해외 골프장에서도 동일한 경험.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. HOW IT WORKS ========== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="how-it-works__header">
+        <span class="section-label reveal">HOW IT WORKS</span>
+        <h2 class="section-title reveal delay-1">3단계로 시작하세요</h2>
+        <p class="section-subtitle reveal delay-2">복잡한 건 없습니다. 지금 바로 시작할 수 있어요.</p>
+      </div>
+      <div class="steps" id="stepsContainer">
+        <div class="step reveal delay-1" data-step="1">
+          <div class="step__number">1</div>
+          <div class="step__icon">📲</div>
+          <h3>회원 가입</h3>
+          <p>이메일 또는 SNS로 30초 만에 가입. 골퍼·캐디 누구나 시작 가능.</p>
+        </div>
+        <div class="step reveal delay-2" data-step="2">
+          <div class="step__number">2</div>
+          <div class="step__icon">📷</div>
+          <h3>QR 스캔</h3>
+          <p>골프장에서 캐디의 QR코드를 스캔. 결제 정보가 자동으로 연결됩니다.</p>
+        </div>
+        <div class="step reveal delay-3" data-step="3">
+          <div class="step__number">3</div>
+          <div class="step__icon">✅</div>
+          <h3>결제 완료</h3>
+          <p>원터치로 결제 끝. 캐디는 즉시 정산, 골퍼는 영수증 자동 수령.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 7. STATS / SOCIAL PROOF ========== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item reveal delay-1">
+          <div class="stat-item__number" data-target="120000" data-suffix="+">0</div>
+          <div class="stat-item__label">누적 결제 건수</div>
+        </div>
+        <div class="stat-item reveal delay-2">
+          <div class="stat-item__number" data-target="3200" data-suffix="+">0</div>
+          <div class="stat-item__label">등록 캐디</div>
+        </div>
+        <div class="stat-item reveal delay-3">
+          <div class="stat-item__number" data-target="98" data-suffix="%">0</div>
+          <div class="stat-item__label">사용자 만족도</div>
+        </div>
+        <div class="stat-item reveal delay-4">
+          <div class="stat-item__number" data-target="15" data-suffix="">0</div>
+          <div class="stat-item__label">제휴 골프장</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. CTA SECTION ========== -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <div class="cta__inner reveal">
+        <h2 class="cta__title">지금 바로 시작하세요</h2>
+        <p class="cta__subtitle">이메일을 입력하고, 캐디피 결제의 새로운 경험을 만나보세요.</p>
+        <form class="cta__form" id="ctaForm" onsubmit="return false;">
+          <input type="email" class="cta__input" placeholder="이메일 주소 입력" required>
+          <button type="submit" class="btn-primary">시작하기 →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 9. FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <h3>GreenJacket</h3>
+          <p>골퍼와 캐디를 위한 스마트 결제 플랫폼. 현금 없이, 정산 걱정 없이.</p>
+        </div>
+        <div class="footer__col">
+          <h4>서비스</h4>
+          <ul>
+            <li><a href="#">원터치 결제</a></li>
+            <li><a href="#">실시간 정산</a></li>
+            <li><a href="#">스마트 매칭</a></li>
+            <li><a href="#">수입 대시보드</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>회사</h4>
+          <ul>
+            <li><a href="#">회사 소개</a></li>
+            <li><a href="#">팀</a></li>
+            <li><a href="#">채용</a></li>
+            <li><a href="#">뉴스룸</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>지원</h4>
+          <ul>
+            <li><a href="#">고객센터</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">이용약관</a></li>
+            <li><a href="#">개인정보처리방침</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 GreenJacket. All rights reserved.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
